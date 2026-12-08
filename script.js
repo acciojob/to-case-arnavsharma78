@@ -1,5 +1,6 @@
 function toCase(text) {
-  // write your code here
+  // write your code her
+	return `${str.toLowerCase()}-${str.toUpperCase()}`;
 }
 
 // DO not change the code below
